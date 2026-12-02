@@ -2,19 +2,19 @@
 
 > *I must design.*
 
-Graduando em Engenharia Mecatrônica na UTFPR. Trabalho no ciclo completo de desenvolvimento de produto: CAD, layout de PCB, montagem e soldagem, fabricação e firmware embarcado.
+Mechatronics Engineering student at UTFPR (Federal University of Technology – Paraná). I work across the full product development cycle: CAD, PCB layout, assembly and soldering, manufacturing and embedded firmware.
 
-## Áreas de atuação
+## Focus areas
 
-- **CAD e design de produto** — modelagem 3D de gabinetes eletrônicos, estruturas veiculares e computadores.
-- **Eletrônica de potência e PCB** — esquemáticos, layout de placas customizadas, soldagem SMD/THT e gerenciamento de energia.
-- **Automação e controle** — programação industrial (Ladder, ST), controle de veículos elétricos, simulação e instrumentação.
-- **Prototipagem e manufatura** — usinagem CNC, impressão 3D (FDM) e validação dimensional.
-- **TI e sistemas** — arquitetura de sistemas, diagnóstico de hardware e customização de SO (OpenCore/Hackintosh).
+- **CAD and product design** — 3D modelling of electronics enclosures, vehicle structures and computers.
+- **Power electronics and PCB** — schematics, custom board layout, SMD/THT soldering and power management.
+- **Automation and control** — industrial programming (Ladder, ST), electric vehicle control, simulation and instrumentation.
+- **Prototyping and manufacturing** — CNC machining, 3D printing (FDM) and dimensional validation.
+- **IT and systems** — systems architecture, hardware diagnostics and OS customisation (OpenCore/Hackintosh).
 
-## Ferramentas
+## Tools
 
-`Python` · `C/C++` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `Fusion 360` · `SolidWorks` · `KiCad` · `ESP32` · `Arduino` · `CNC` · `Soldagem SMD/THT` · `3D Printing` · `OpenCore` · `Linux`
+`Python` · `C/C++` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `Fusion 360` · `SolidWorks` · `KiCad` · `ESP32` · `Arduino` · `CNC` · `SMD/THT Soldering` · `3D Printing` · `OpenCore` · `Linux`
 
 ## GitHub
 
@@ -27,6 +27,6 @@ Graduando em Engenharia Mecatrônica na UTFPR. Trabalho no ciclo completo de des
   <img src="https://streak-stats.demolab.com/?user=E2cXX1&theme=dark&hide_border=false" alt="GitHub Streak" />
 </p>
 
-## Contato
+## Contact
 
 [educarvalllho@gmail.com](mailto:educarvalllho@gmail.com)
