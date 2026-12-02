@@ -16,16 +16,15 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
 
 `Python` · `C/C++` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `Fusion 360` · `SolidWorks` · `KiCad` · `ESP32` · `Arduino` · `CNC` · `SMD/THT Soldering` · `3D Printing` · `OpenCore` · `Linux`
 
-## GitHub
+## Selected work
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=E2cXX1&theme=dark&hide_border=false&include_all_commits=false&count_private=false" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=E2cXX1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" height="150" alt="Top Languages" />
+  <a href="https://github.com/E2cXX1/Capi-Cantilever-3D-Printer">
+    <img src="assets/capi-cantilever.png" alt="Capi — cantilever 3D printer" width="820" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=E2cXX1&theme=dark&hide_border=false" alt="GitHub Streak" />
-</p>
+**Capi** — a cantilever 3D printer I designed and documented end to end: MGN9H linear rails on X/Y/Z, a 180 × 180 mm build area and an MKS SBase V1.3 running Smoothieware. Sources, BOM and build guide: [E2cXX1/Capi-Cantilever-3D-Printer](https://github.com/E2cXX1/Capi-Cantilever-3D-Printer).
 
 ## Contact
 
