@@ -2,27 +2,21 @@
 
 > *I must design.*
 
-Graduando na reta final de **Engenharia Mecatrônica na UTFPR** (Universidade Tecnológica Federal do Paraná). Desenvolvedor focado no ciclo completo de desenvolvimento de produtos — da concepção CAD ao layout de PCB, montagem/soldagem, fabricação e firmware embarcado.
+Graduando em Engenharia Mecatrônica na UTFPR. Trabalho no ciclo completo de desenvolvimento de produto: CAD, layout de PCB, montagem e soldagem, fabricação e firmware embarcado.
 
----
+## Áreas de atuação
 
-### 🛠️ Áreas de Atuação & Competências
+- **CAD e design de produto** — modelagem 3D de gabinetes eletrônicos, estruturas veiculares e computadores.
+- **Eletrônica de potência e PCB** — esquemáticos, layout de placas customizadas, soldagem SMD/THT e gerenciamento de energia.
+- **Automação e controle** — programação industrial (Ladder, ST), controle de veículos elétricos, simulação e instrumentação.
+- **Prototipagem e manufatura** — usinagem CNC, impressão 3D (FDM) e validação dimensional.
+- **TI e sistemas** — arquitetura de sistemas, diagnóstico de hardware e customização de SO (OpenCore/Hackintosh).
 
-* **CAD & Design de Produtos:** Modelagem 3D para gabinetes eletrônicos, estruturas veiculares e computadores.
-* **Eletrônica de Potência & PCB:** Esquemáticos, layout de placas customizadas, soldagem SMD/THT e gerenciamento de energia.
-* **Automação & Controle:** Programação industrial (Ladder, ST), controle de veículos elétricos, simulação e instrumentação.
-* **Prototipagem & Manufatura:** Usinagem CNC, impressão 3D (FDM) e validação dimensional física.
-* **TI & Sistemas:** Arquitetura de sistemas, diagnósticos de hardware e customização de SO (OpenCore/Hackintosh).
-
----
-
-### 💻 Stack & Ferramentas
+## Ferramentas
 
 `Python` · `C/C++` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `Fusion 360` · `SolidWorks` · `KiCad` · `ESP32` · `Arduino` · `CNC` · `Soldagem SMD/THT` · `3D Printing` · `OpenCore` · `Linux`
 
----
-
-### 📊 GitHub Stats
+## GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=E2cXX1&theme=dark&hide_border=false&include_all_commits=false&count_private=false" height="150" alt="GitHub Stats" />
@@ -33,14 +27,6 @@ Graduando na reta final de **Engenharia Mecatrônica na UTFPR** (Universidade Te
   <img src="https://streak-stats.demolab.com/?user=E2cXX1&theme=dark&hide_border=false" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://komarev.com/ghpvc/?username=E2cXX1&color=blue" alt="Profile Views" />
-  </a>
-</p>
+## Contato
 
----
-
-### 📫 Contato
-
-* **Email:** [educarvalllho@gmail.com](mailto:educarvalllho@gmail.com)
+[educarvalllho@gmail.com](mailto:educarvalllho@gmail.com)
