@@ -1,118 +1,75 @@
-# Eduardo Carvalho
+<p align="center">
+  <img src="assets/header.svg" alt="Eduardo Carvalho — Mechatronics Engineering, UTFPR" width="100%" />
+</p>
 
-> *I must design.*
+<p align="center">
+  <a href="mailto:educarvalllho@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/UTFPR%20%C2%B7%20Mechatronics-1F6FEB?style=for-the-badge" alt="UTFPR · Mechatronics" />
+  <img src="https://img.shields.io/badge/Paran%C3%A1%2C%20Brazil-2EA043?style=for-the-badge" alt="Paraná, Brazil" />
+</p>
 
-Mechatronics Engineering student at UTFPR (Federal University of Technology – Paraná). I design, build and document hardware end to end — CAD, PCB, manufacturing and firmware. These are the projects I've published so far.
+I design, build and document hardware end to end: mechanical CAD, power electronics and PCBs, prototyping and the firmware that ties it together. Below is a selection of projects I've taken from idea to working prototype.
 
-## Projects
-
-<table>
-  <tr>
-    <td width="42%" align="center">
-      <a href="https://github.com/E2cXX1/3d-printer-cantilever-capi">
-        <img src="assets/capi-printer.jpg" alt="Capi — cantilever 3D printer, built and printing" width="360" />
-      </a>
-    </td>
-    <td width="58%">
-      <h3>01 · Capi — Cantilever 3D Printer</h3>
-      <p>A cantilever FDM printer I designed in SolidWorks, built and documented end to end, from the frame and linear rails to the firmware and calibration.</p>
-      <ul>
-        <li>180 × 180 × 180 mm build volume, 24 V heated bed</li>
-        <li>3 × MGN9H linear rails (X/Y/Z), T8 lead screw on Z</li>
-        <li>MKS SBase V1.3 running Smoothieware</li>
-        <li>STLs, SolidWorks sources, BOM and step-by-step build guide</li>
-      </ul>
-      <p><code>SolidWorks</code> <code>3D Printing</code> <code>Smoothieware</code> <code>Electronics</code></p>
-      <p><a href="https://github.com/E2cXX1/3d-printer-cantilever-capi"><b>View project →</b></a></p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="58%">
-      <h3>02 · SmartMed — Automatic Medication Dispenser</h3>
-      <p>A portable, battery-powered device that stores and releases medication doses on schedule, helping patients stick to their treatment. It has 16 internal compartments, a magnetic lid and a display, and it is configured and monitored remotely through Telegram.</p>
-      <p>Team project for Integrator Project 1 (Mechatronics Engineering, UTFPR).</p>
-      <p><b>My role:</b></p>
-      <ul>
-        <li>Project manager — planning and team coordination</li>
-        <li>CAD design — enclosure and mechanism modelled in SolidWorks</li>
-        <li>Fabrication — 3D printing and assembly of the prototype</li>
-      </ul>
-      <p><code>Project Management</code> <code>SolidWorks</code> <code>3D Printing</code> <code>Prototyping</code></p>
-      <p>
-        <a href="https://youtu.be/jA7E77p_Ico">
-          <img src="assets/smartmed-video.jpg" alt="Watch the SmartMed demo video on YouTube" width="320" />
-        </a>
-        <br />
-        <a href="https://youtu.be/jA7E77p_Ico"><b>▶ Watch the demo video</b></a>
-      </p>
-      <p><a href="https://github.com/E2cXX1/smartmed-medication-dispenser"><b>View project →</b></a></p>
-    </td>
-    <td width="42%" align="center">
-      <a href="https://github.com/E2cXX1/smartmed-medication-dispenser">
-        <img src="assets/smartmed.jpg" alt="SmartMed — final prototype" width="300" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="45%" align="center">
-      <a href="https://github.com/E2cXX1/dc-dc-boost-converter">
-        <img src="assets/boost-v2-pcb.png" alt="Boost converter — version 2 PCB layout in KiCad" width="400" />
-      </a>
-      <br /><sub>Version 2 PCB layout (KiCad)</sub>
-    </td>
-    <td width="55%">
-      <h3>03 · DC-DC Boost Converter with Closed-Loop Control</h3>
-      <p>A 5 V → 12 V boost converter I sized, designed and built, with closed-loop voltage control from an ESP32, used to drive a 12 V fan from a 5 V USB-C input.</p>
-      <ul>
-        <li>312.5 kHz switching, 47 µH inductor, SS35 Schottky, 33 µF output (~5.7 mV calculated ripple)</li>
-        <li>TC4420 gate driver; AON6426 MOSFET on v1, D4184 on v2</li>
-        <li>Digital PI loop at 1 kHz with 8-bit PWM and a 5 s soft-start ramp</li>
-        <li>SMD board; v2 redesigned to fix the v1 issues (floating gate, MOSFET failure on load disconnect)</li>
-        <li>Validated: holds the fan at its target voltage, silent, below 40 °C</li>
-      </ul>
-      <p><code>Power Electronics</code> <code>KiCad</code> <code>ESP32</code> <code>Control</code> <code>SMD Soldering</code></p>
-      <p><a href="https://github.com/E2cXX1/dc-dc-boost-converter"><b>View project →</b></a></p>
-    </td>
-  </tr>
-</table>
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>04 · OpenCore EFI — i5-12500H + RX 6600M</h3>
-      <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i5-12500H and a Radeon RX 6600M, running macOS Sonoma.</p>
-      <ul>
-        <li>Metal 3 acceleration on the RX 6600M</li>
-        <li>Native Wi-Fi/Bluetooth (BCM94360), AirDrop and Handoff</li>
-        <li>P-core + E-core power management</li>
-      </ul>
-      <p><code>OpenCore</code> <code>macOS</code> <code>ACPI</code></p>
-      <p><a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><b>View project →</b></a></p>
+      <a href="https://github.com/E2cXX1/3d-printer-cantilever-capi"><img src="assets/card-capi.png" alt="Capi — Cantilever 3D Printer" width="100%" /></a>
+      <h3>Capi — Cantilever 3D Printer</h3>
+      <p>Cantilever FDM printer designed in SolidWorks, then built and documented end to end: 180 × 180 × 180 mm, MGN9H rails on every axis and an MKS SBase running Smoothieware.</p>
+      <p><img src="https://img.shields.io/badge/SolidWorks-1F2937?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" /> <img src="https://img.shields.io/badge/3D%20Printing-1F2937?style=flat-square" alt="3D Printing" /> <img src="https://img.shields.io/badge/Smoothieware-1F2937?style=flat-square" alt="Smoothieware" /></p>
+      <p><a href="https://github.com/E2cXX1/3d-printer-cantilever-capi"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>05 · OpenCore EFI — i7-12700H + RX 580</h3>
-      <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i7-12700H and a Radeon RX 580, running macOS Sonoma.</p>
-      <ul>
-        <li>Native RX 580 acceleration (Metal 3 / DRM)</li>
-        <li>Native Wi-Fi/Bluetooth (BCM94360), AirDrop and Handoff</li>
-        <li>Sleep/wake and native NVRAM</li>
-      </ul>
-      <p><code>OpenCore</code> <code>macOS</code> <code>ACPI</code></p>
-      <p><a href="https://github.com/E2cXX1/EFI-i7-12700H-RX-580-Erying"><b>View project →</b></a></p>
+      <a href="https://github.com/E2cXX1/smartmed-medication-dispenser"><img src="assets/card-smartmed.png" alt="SmartMed — Medication Dispenser" width="100%" /></a>
+      <h3>SmartMed — Medication Dispenser</h3>
+      <p>Portable, battery-powered dispenser with 16 compartments, controlled through Telegram. Team project at UTFPR. I was the <b>project manager</b> and handled the <b>CAD design</b> and <b>fabrication</b>.</p>
+      <p><img src="https://img.shields.io/badge/Project%20Management-1F2937?style=flat-square" alt="Project Management" /> <img src="https://img.shields.io/badge/SolidWorks-1F2937?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" /> <img src="https://img.shields.io/badge/3D%20Printing-1F2937?style=flat-square" alt="3D Printing" /></p>
+      <p><a href="https://github.com/E2cXX1/smartmed-medication-dispenser"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> <a href="https://youtu.be/jA7E77p_Ico"><img src="https://img.shields.io/badge/Demo%20video-C4302B?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/E2cXX1/dc-dc-boost-converter"><img src="assets/card-boost.png" alt="DC-DC Boost Converter" width="100%" /></a>
+      <h3>DC-DC Boost Converter</h3>
+      <p>5 V → 12 V converter sized from scratch, with an SMD board designed in KiCad and an ESP32 running a closed-loop PI controller at 312.5 kHz. Two hardware revisions.</p>
+      <p><img src="https://img.shields.io/badge/Power%20Electronics-1F2937?style=flat-square" alt="Power Electronics" /> <img src="https://img.shields.io/badge/KiCad-1F2937?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" /> <img src="https://img.shields.io/badge/ESP32-1F2937?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /></p>
+      <p><a href="https://github.com/E2cXX1/dc-dc-boost-converter"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/E2cXX1/EFI-i7-12700H-RX-580-Erying"><img src="assets/card-efi.png" alt="OpenCore EFI — Alder Lake" width="100%" /></a>
+      <h3>OpenCore EFI — Alder Lake</h3>
+      <p>Working OpenCore EFIs for macOS Sonoma on Erying B660M boards, with GPU acceleration, native Wi-Fi/Bluetooth and P/E-core power management.</p>
+      <p><img src="https://img.shields.io/badge/OpenCore-1F2937?style=flat-square" alt="OpenCore" /> <img src="https://img.shields.io/badge/macOS-1F2937?style=flat-square&logo=apple&logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/ACPI-1F2937?style=flat-square" alt="ACPI" /></p>
+      <p><a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><img src="https://img.shields.io/badge/i5%20%2B%20RX%206600M-24292F?style=for-the-badge&logo=github&logoColor=white" alt="i5 + RX 6600M" /></a> <a href="https://github.com/E2cXX1/EFI-i7-12700H-RX-580-Erying"><img src="https://img.shields.io/badge/i7%20%2B%20RX%20580-24292F?style=for-the-badge&logo=github&logoColor=white" alt="i7 + RX 580" /></a></p>
     </td>
   </tr>
 </table>
 
 ## Toolbox
 
-`SolidWorks` · `Fusion 360` · `KiCad` · `Python` · `C/C++` · `ESP32` · `Arduino` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `CNC` · `SMD/THT Soldering` · `3D Printing` · `OpenCore` · `Linux`
+<table>
+  <tr>
+    <td><b>Design</b></td>
+    <td><img src="https://img.shields.io/badge/SolidWorks-161B22?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" /> <img src="https://img.shields.io/badge/Fusion%20360-161B22?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360" /> <img src="https://img.shields.io/badge/KiCad-161B22?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" /></td>
+  </tr>
+  <tr>
+    <td><b>Electronics</b></td>
+    <td><img src="https://img.shields.io/badge/ESP32-161B22?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/Arduino-161B22?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" /> <img src="https://img.shields.io/badge/SMD%2FTHT%20Soldering-161B22?style=flat-square" alt="SMD/THT Soldering" /> <img src="https://img.shields.io/badge/Power%20Electronics-161B22?style=flat-square" alt="Power Electronics" /></td>
+  </tr>
+  <tr>
+    <td><b>Software</b></td>
+    <td><img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C%2FC%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" /> <img src="https://img.shields.io/badge/MATLAB-161B22?style=flat-square" alt="MATLAB" /> <img src="https://img.shields.io/badge/LabVIEW-161B22?style=flat-square" alt="LabVIEW" /> <img src="https://img.shields.io/badge/Ladder%20%2F%20ST-161B22?style=flat-square" alt="Ladder / ST" /></td>
+  </tr>
+  <tr>
+    <td><b>Fabrication</b></td>
+    <td><img src="https://img.shields.io/badge/3D%20Printing%20%28FDM%29-161B22?style=flat-square" alt="3D Printing (FDM)" /> <img src="https://img.shields.io/badge/CNC%20Machining-161B22?style=flat-square" alt="CNC Machining" /></td>
+  </tr>
+  <tr>
+    <td><b>Systems</b></td>
+    <td><img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/OpenCore-161B22?style=flat-square" alt="OpenCore" /> <img src="https://img.shields.io/badge/macOS-161B22?style=flat-square&logo=apple&logoColor=white" alt="macOS" /></td>
+  </tr>
+</table>
 
-## Contact
-
-[educarvalllho@gmail.com](mailto:educarvalllho@gmail.com)
+<p align="center"><sub>More projects coming soon.</sub></p>
