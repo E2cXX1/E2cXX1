@@ -48,9 +48,12 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
         <br />
         <a href="https://youtu.be/jA7E77p_Ico"><b>▶ Watch the demo video</b></a>
       </p>
+      <p><a href="https://github.com/E2cXX1/smartmed-medication-dispenser"><b>View project →</b></a></p>
     </td>
     <td width="42%" align="center">
-      <img src="assets/smartmed.jpg" alt="SmartMed — final prototype" width="300" />
+      <a href="https://github.com/E2cXX1/smartmed-medication-dispenser">
+        <img src="assets/smartmed.jpg" alt="SmartMed — final prototype" width="300" />
+      </a>
     </td>
   </tr>
 </table>
@@ -58,7 +61,9 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
 <table>
   <tr>
     <td width="45%" align="center">
-      <img src="assets/boost-v2-pcb.png" alt="Boost converter — version 2 PCB layout in KiCad" width="400" />
+      <a href="https://github.com/E2cXX1/dc-dc-boost-converter">
+        <img src="assets/boost-v2-pcb.png" alt="Boost converter — version 2 PCB layout in KiCad" width="400" />
+      </a>
       <br /><sub>Version 2 PCB layout (KiCad)</sub>
     </td>
     <td width="55%">
@@ -72,6 +77,7 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
         <li>Validated: holds the fan at its target voltage, silent, below 40 °C</li>
       </ul>
       <p><code>Power Electronics</code> <code>KiCad</code> <code>ESP32</code> <code>Control</code> <code>SMD Soldering</code></p>
+      <p><a href="https://github.com/E2cXX1/dc-dc-boost-converter"><b>View project →</b></a></p>
     </td>
   </tr>
 </table>
