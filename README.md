@@ -57,8 +57,29 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
 
 <table>
   <tr>
+    <td width="45%" align="center">
+      <img src="assets/boost-v2-pcb.png" alt="Boost converter — version 2 PCB layout in KiCad" width="400" />
+      <br /><sub>Version 2 PCB layout (KiCad)</sub>
+    </td>
+    <td width="55%">
+      <h3>03 · DC-DC Boost Converter with Closed-Loop Control</h3>
+      <p>A 5 V → 12 V boost converter I sized, designed and built, with closed-loop voltage control from an ESP32, used to drive a 12 V fan from a 5 V USB-C input.</p>
+      <ul>
+        <li>312.5 kHz switching, 47 µH inductor, SS35 Schottky, 33 µF output (~5.7 mV calculated ripple)</li>
+        <li>TC4420 gate driver; AON6426 MOSFET on v1, D4184 on v2</li>
+        <li>Digital PI loop at 1 kHz with 8-bit PWM and a 5 s soft-start ramp</li>
+        <li>SMD board; v2 redesigned to fix the v1 issues (floating gate, MOSFET failure on load disconnect)</li>
+        <li>Validated: holds the fan at its target voltage, silent, below 40 °C</li>
+      </ul>
+      <p><code>Power Electronics</code> <code>KiCad</code> <code>ESP32</code> <code>Control</code> <code>SMD Soldering</code></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
-      <h3>03 · OpenCore EFI — i5-12500H + RX 6600M</h3>
+      <h3>04 · OpenCore EFI — i5-12500H + RX 6600M</h3>
       <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i5-12500H and a Radeon RX 6600M, running macOS Sonoma.</p>
       <ul>
         <li>Metal 3 acceleration on the RX 6600M</li>
@@ -69,7 +90,7 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
       <p><a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><b>View project →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · OpenCore EFI — i7-12700H + RX 580</h3>
+      <h3>05 · OpenCore EFI — i7-12700H + RX 580</h3>
       <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i7-12700H and a Radeon RX 580, running macOS Sonoma.</p>
       <ul>
         <li>Native RX 580 acceleration (Metal 3 / DRM)</li>
