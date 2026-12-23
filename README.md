@@ -38,7 +38,7 @@ I design, build and document hardware end to end: mechanical CAD, power electron
       <p><a href="https://github.com/E2cXX1/dc-dc-boost-converter"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/E2cXX1/EFI-i7-12700H-RX-580-Erying"><img src="assets/card-efi.png" alt="OpenCore EFI — Alder Lake" width="100%" /></a>
+      <a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><img src="assets/card-efi.png" alt="OpenCore EFI — Alder Lake" width="100%" /></a>
       <h3>OpenCore EFI — Alder Lake</h3>
       <p>Working OpenCore EFIs for macOS Sonoma on Erying B660M boards, with GPU acceleration, native Wi-Fi/Bluetooth and P/E-core power management.</p>
       <p><img src="https://img.shields.io/badge/OpenCore-1F2937?style=flat-square" alt="OpenCore" /> <img src="https://img.shields.io/badge/macOS-1F2937?style=flat-square&logo=apple&logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/ACPI-1F2937?style=flat-square" alt="ACPI" /></p>
