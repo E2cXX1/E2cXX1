@@ -1,14 +1,14 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Photos of my projects: Capi 3D printer, SmartMed dispenser, boost converter PCB and OpenCore Hackintosh" width="100%" />
-</p>
-
 <h1 align="center">Eduardo Carvalho</h1>
 
 <p align="center">
-  <b>Mechatronics Engineering student · UTFPR</b><br />
-  Mechanical design · Power electronics &amp; PCB · Prototyping · Embedded systems<br />
-  <i>“I must design.”</i>
+  <b>Mechatronics Engineering student · UTFPR</b>
 </p>
+
+<p align="center">
+  <img src="assets/roles.svg" alt="Mechanical design & CAD · Power electronics & PCB design · Prototyping & manufacturing · Embedded systems & control" width="640" />
+</p>
+
+<p align="center"><i>“I must design.”</i></p>
 
 <p align="center">
   <a href="mailto:educarvalllho@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>

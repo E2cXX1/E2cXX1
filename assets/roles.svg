@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="44" viewBox="0 0 640 44">
+  <style>
+    .role { font: 600 24px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #2f81f7;
+            opacity: 0; animation: cycle 12s infinite; }
+    .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; } .r4 { animation-delay: 9s; }
+    @keyframes cycle {
+      0%   { opacity: 0; transform: translateY(8px); }
+      3%   { opacity: 1; transform: translateY(0); }
+      22%  { opacity: 1; transform: translateY(0); }
+      25%  { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; }
+    }
+  </style>
+  <text class="role"    x="320" y="30" text-anchor="middle">Mechanical design &amp; CAD</text>
+  <text class="role r2" x="320" y="30" text-anchor="middle">Power electronics &amp; PCB design</text>
+  <text class="role r3" x="320" y="30" text-anchor="middle">Prototyping &amp; manufacturing</text>
+  <text class="role r4" x="320" y="30" text-anchor="middle">Embedded systems &amp; control</text>
+</svg>
