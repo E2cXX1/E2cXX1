@@ -30,8 +30,35 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
 
 <table>
   <tr>
+    <td width="58%">
+      <h3>02 · SmartMed — Automatic Medication Dispenser</h3>
+      <p>A portable, battery-powered device that stores and releases medication doses on schedule, helping patients stick to their treatment. It has 16 internal compartments, a magnetic lid and a display, and it is configured and monitored remotely through Telegram.</p>
+      <p>Team project for Integrator Project 1 (Mechatronics Engineering, UTFPR).</p>
+      <p><b>My role:</b></p>
+      <ul>
+        <li>Project manager — planning and team coordination</li>
+        <li>CAD design — enclosure and mechanism modelled in SolidWorks</li>
+        <li>Fabrication — 3D printing and assembly of the prototype</li>
+      </ul>
+      <p><code>Project Management</code> <code>SolidWorks</code> <code>3D Printing</code> <code>Prototyping</code></p>
+      <p>
+        <a href="https://youtu.be/jA7E77p_Ico">
+          <img src="assets/smartmed-video.jpg" alt="Watch the SmartMed demo video on YouTube" width="320" />
+        </a>
+        <br />
+        <a href="https://youtu.be/jA7E77p_Ico"><b>▶ Watch the demo video</b></a>
+      </p>
+    </td>
+    <td width="42%" align="center">
+      <img src="assets/smartmed.jpg" alt="SmartMed — final prototype" width="300" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
-      <h3>02 · OpenCore EFI — i5-12500H + RX 6600M</h3>
+      <h3>03 · OpenCore EFI — i5-12500H + RX 6600M</h3>
       <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i5-12500H and a Radeon RX 6600M, running macOS Sonoma.</p>
       <ul>
         <li>Metal 3 acceleration on the RX 6600M</li>
@@ -42,7 +69,7 @@ Mechatronics Engineering student at UTFPR (Federal University of Technology – 
       <p><a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><b>View project →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>03 · OpenCore EFI — i7-12700H + RX 580</h3>
+      <h3>04 · OpenCore EFI — i7-12700H + RX 580</h3>
       <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i7-12700H and a Radeon RX 580, running macOS Sonoma.</p>
       <ul>
         <li>Native RX 580 acceleration (Metal 3 / DRM)</li>
