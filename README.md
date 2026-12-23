@@ -15,7 +15,7 @@ I design, build and document hardware end to end: mechanical CAD, power electron
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/E2cXX1/3d-printer-cantilever-capi"><img src="assets/card-capi.png" alt="Capi — Cantilever 3D Printer" width="100%" /></a>
+      <a href="https://github.com/E2cXX1/3d-printer-cantilever-capi"><img src="assets/capi-photo.png" alt="Capi — Cantilever 3D Printer" width="100%" /></a>
       <h3>Capi — Cantilever 3D Printer</h3>
       <p>Cantilever FDM printer designed in SolidWorks, then built and documented end to end: 180 × 180 × 180 mm, MGN9H rails on every axis and an MKS SBase running Smoothieware.</p>
       <p><img src="https://img.shields.io/badge/SolidWorks-1F2937?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" /> <img src="https://img.shields.io/badge/3D%20Printing-1F2937?style=flat-square" alt="3D Printing" /> <img src="https://img.shields.io/badge/Smoothieware-1F2937?style=flat-square" alt="Smoothieware" /></p>
@@ -38,7 +38,7 @@ I design, build and document hardware end to end: mechanical CAD, power electron
       <p><a href="https://github.com/E2cXX1/dc-dc-boost-converter"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><img src="assets/card-efi.png" alt="OpenCore EFI — Alder Lake" width="100%" /></a>
+      <a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><img src="assets/opencore-about.png" alt="OpenCore EFI — Alder Lake" width="100%" /></a>
       <h3>OpenCore EFI — Alder Lake</h3>
       <p>Working OpenCore EFIs for macOS Sonoma on Erying B660M boards, with GPU acceleration, native Wi-Fi/Bluetooth and P/E-core power management.</p>
       <p><img src="https://img.shields.io/badge/OpenCore-1F2937?style=flat-square" alt="OpenCore" /> <img src="https://img.shields.io/badge/macOS-1F2937?style=flat-square&logo=apple&logoColor=white" alt="macOS" /> <img src="https://img.shields.io/badge/ACPI-1F2937?style=flat-square" alt="ACPI" /></p>
