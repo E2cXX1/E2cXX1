@@ -1,5 +1,13 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Eduardo Carvalho — Mechatronics Engineering, UTFPR" width="100%" />
+  <img src="assets/banner.png" alt="Photos of my projects: Capi 3D printer, SmartMed dispenser, boost converter PCB and OpenCore Hackintosh" width="100%" />
+</p>
+
+<h1 align="center">Eduardo Carvalho</h1>
+
+<p align="center">
+  <b>Mechatronics Engineering student · UTFPR</b><br />
+  Mechanical design · Power electronics &amp; PCB · Prototyping · Embedded systems<br />
+  <i>“I must design.”</i>
 </p>
 
 <p align="center">
