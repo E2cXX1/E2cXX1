@@ -2,29 +2,62 @@
 
 > *I must design.*
 
-Mechatronics Engineering student at UTFPR (Federal University of Technology – Paraná). I work across the full product development cycle: CAD, PCB layout, assembly and soldering, manufacturing and embedded firmware.
+Mechatronics Engineering student at UTFPR (Federal University of Technology – Paraná). I design, build and document hardware end to end — CAD, PCB, manufacturing and firmware. These are the projects I've published so far.
 
-## Focus areas
+## Projects
 
-- **CAD and product design** — 3D modelling of electronics enclosures, vehicle structures and computers.
-- **Power electronics and PCB** — schematics, custom board layout, SMD/THT soldering and power management.
-- **Automation and control** — industrial programming (Ladder, ST), electric vehicle control, simulation and instrumentation.
-- **Prototyping and manufacturing** — CNC machining, 3D printing (FDM) and dimensional validation.
-- **IT and systems** — systems architecture, hardware diagnostics and OS customisation (OpenCore/Hackintosh).
+<table>
+  <tr>
+    <td width="42%" align="center">
+      <a href="https://github.com/E2cXX1/3d-printer-cantilever-capi">
+        <img src="assets/capi-printer.jpg" alt="Capi — cantilever 3D printer, built and printing" width="360" />
+      </a>
+    </td>
+    <td width="58%">
+      <h3>01 · Capi — Cantilever 3D Printer</h3>
+      <p>A cantilever FDM printer I designed in SolidWorks, built and documented end to end, from the frame and linear rails to the firmware and calibration.</p>
+      <ul>
+        <li>180 × 180 × 180 mm build volume, 24 V heated bed</li>
+        <li>3 × MGN9H linear rails (X/Y/Z), T8 lead screw on Z</li>
+        <li>MKS SBase V1.3 running Smoothieware</li>
+        <li>STLs, SolidWorks sources, BOM and step-by-step build guide</li>
+      </ul>
+      <p><code>SolidWorks</code> <code>3D Printing</code> <code>Smoothieware</code> <code>Electronics</code></p>
+      <p><a href="https://github.com/E2cXX1/3d-printer-cantilever-capi"><b>View project →</b></a></p>
+    </td>
+  </tr>
+</table>
 
-## Tools
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>02 · OpenCore EFI — i5-12500H + RX 6600M</h3>
+      <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i5-12500H and a Radeon RX 6600M, running macOS Sonoma.</p>
+      <ul>
+        <li>Metal 3 acceleration on the RX 6600M</li>
+        <li>Native Wi-Fi/Bluetooth (BCM94360), AirDrop and Handoff</li>
+        <li>P-core + E-core power management</li>
+      </ul>
+      <p><code>OpenCore</code> <code>macOS</code> <code>ACPI</code></p>
+      <p><a href="https://github.com/E2cXX1/EFI-i7-12500H-RX-6600m-Erying"><b>View project →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>03 · OpenCore EFI — i7-12700H + RX 580</h3>
+      <p>Working OpenCore EFI for an Erying B660M board with an Alder Lake i7-12700H and a Radeon RX 580, running macOS Sonoma.</p>
+      <ul>
+        <li>Native RX 580 acceleration (Metal 3 / DRM)</li>
+        <li>Native Wi-Fi/Bluetooth (BCM94360), AirDrop and Handoff</li>
+        <li>Sleep/wake and native NVRAM</li>
+      </ul>
+      <p><code>OpenCore</code> <code>macOS</code> <code>ACPI</code></p>
+      <p><a href="https://github.com/E2cXX1/EFI-i7-12700H-RX-580-Erying"><b>View project →</b></a></p>
+    </td>
+  </tr>
+</table>
 
-`Python` · `C/C++` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `Fusion 360` · `SolidWorks` · `KiCad` · `ESP32` · `Arduino` · `CNC` · `SMD/THT Soldering` · `3D Printing` · `OpenCore` · `Linux`
+## Toolbox
 
-## Selected work
-
-<p align="center">
-  <a href="https://github.com/E2cXX1/Capi-Cantilever-3D-Printer">
-    <img src="assets/capi-cantilever.png" alt="Capi — cantilever 3D printer" width="820" />
-  </a>
-</p>
-
-**Capi** — a cantilever 3D printer I designed and documented end to end: MGN9H linear rails on X/Y/Z, a 180 × 180 mm build area and an MKS SBase V1.3 running Smoothieware. Sources, BOM and build guide: [E2cXX1/Capi-Cantilever-3D-Printer](https://github.com/E2cXX1/Capi-Cantilever-3D-Printer).
+`SolidWorks` · `Fusion 360` · `KiCad` · `Python` · `C/C++` · `ESP32` · `Arduino` · `Ladder` · `ST` · `MATLAB` · `LabVIEW` · `CNC` · `SMD/THT Soldering` · `3D Printing` · `OpenCore` · `Linux`
 
 ## Contact
 
